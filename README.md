@@ -1,6 +1,5 @@
 # power-bi-projects
 
-
 📊 Telangana Insights Dashboard – Summary
 1. Key Metrics (Top Section)
 
